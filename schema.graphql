@@ -1,0 +1,10 @@
+type ValueStored @entity(immutable: true) {
+  id: Bytes!
+  user: Bytes! # address
+  oldValue: BigInt! # uint256
+  newValue: BigInt! # uint256
+  timestamp: BigInt! # uint256
+  blockNumber: BigInt!
+  blockTimestamp: BigInt!
+  transactionHash: Bytes!
+}
